@@ -1,0 +1,6 @@
+{
+  "name": "AegisMT5 Command Center",
+  "description": "Institutional MetaTrader 5 algorithmic trading terminal, multi-strategy engine, capital protection suite, AI market regime filter, and native MQL5/Python code generator for Forex, Gold (XAUUSD), and Indices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
